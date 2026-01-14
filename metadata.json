@@ -1,0 +1,7 @@
+{
+  "name": "Siliguri Grand Receptionist",
+  "description": "A multilingual AI receptionist for a hotel in Siliguri, capable of speaking Hindi, Bengali, and English using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
